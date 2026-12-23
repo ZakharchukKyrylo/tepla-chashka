@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="uk" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Меню, години та схема маршруту навчальної кав’ярні Тепла чашка у Луцьку.">
+  <title>Тепла чашка — навчальний сайт кав’ярні</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap header-row">
+      <a class="brand" href="#top">Тепла чашка</a>
+      <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false">☰ Меню</button>
+      <nav id="nav" class="links" aria-label="Основна навігація">
+        <a href="#menu">Меню</a><a href="#hours">Години</a><a href="#route">Маршрут</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Кав’ярня · Луцьк</p>
+        <h1>Тепла<br>чашка</h1>
+        <p>Еспресо, лате й капучино в центрі Луцька.</p>
+        <a class="primary" href="#menu">Переглянути меню</a>
+      </div>
+      <picture class="hero-media">
+        <source srcset="interior-small.jpg" media="(max-width: 767px)">
+        <img src="interior.jpg" width="768" height="512" alt="Чашка кави на столі біля вікна кав’ярні">
+      </picture>
+    </section>
+    <section id="menu" class="drinks">
+      <h2>Меню напоїв</h2>
+      <div class="filters" role="group" aria-label="Фільтр напоїв">
+        <button type="button" data-filter="all" aria-pressed="true">Усі</button>
+        <button type="button" data-filter="classic" aria-pressed="false">Класичні</button>
+        <button type="button" data-filter="milk" aria-pressed="false">Молочні</button>
+      </div>
+      <div class="cards" id="drink-cards">
+        <article class="card" data-kind="classic"><img src="espresso.jpg" alt="" width="640" height="480" loading="lazy"><h3>Еспресо</h3><p>Міцний напій, 30 мл.</p><strong>55 грн</strong></article>
+        <article class="card" data-kind="milk"><img src="cappuccino.jpg" alt="" width="640" height="480" loading="lazy"><h3>Капучино</h3><p>Еспресо й молочна піна, 180 мл.</p><strong>75 грн</strong></article>
+        <article class="card" data-kind="milk"><img src="latte.jpg" alt="" width="640" height="480" loading="lazy"><h3>Лате</h3><p>Еспресо з теплим молоком, 250 мл.</p><strong>80 грн</strong></article>
+      </div>
+      <p class="special-control"><button id="show-special" type="button">Показати напій дня</button></p>
+    </section>
+    <section class="info">
+      <div id="hours">
+        <h2>Години роботи</h2>
+        <dl><dt>Пн–Пт</dt><dd>08:00–19:00</dd><dt>Сб–Нд</dt><dd>09:00–18:00</dd></dl>
+      </div>
+      <div id="route">
+        <h2>Як дістатися</h2>
+        <p>Від Театрального майдану пройдіть у бік вулиці Лесі Українки. На схемі показано умовне розташування кав’ярні.</p>
+        <iframe class="map" src="map.html" title="Навчальна схема маршруту від Театрального майдану" width="640" height="360"></iframe>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap site-foot"><p>Тепла чашка · навчальний проєкт</p><a href="#top">На початок</a></footer>
+</body>
+</html>
